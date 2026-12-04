@@ -1,0 +1,26 @@
+{
+  "name": "현황판",
+  "short_name": "현황판",
+  "description": "출장·구직·생활을 한 화면에 정리한 개인 현황판",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#F1F2F4",
+  "theme_color": "#F1F2F4",
+  "categories": ["productivity", "lifestyle"],
+  "icons": [
+    { "src": "./icons/icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "진행 보드", "url": "./#board" },
+    { "name": "일정", "url": "./#plan" },
+    { "name": "메모", "url": "./#notes" }
+  ]
+}
