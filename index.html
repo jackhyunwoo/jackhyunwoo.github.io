@@ -395,14 +395,14 @@ html[data-theme="dark"] .seg-ind{background:#272D37;box-shadow:0 1px 3px rgba(0,
   background:color-mix(in srgb,var(--bg) 82%,transparent);
   -webkit-backdrop-filter:saturate(180%) blur(22px);backdrop-filter:saturate(180%) blur(22px);
   border-top:1px solid var(--line)}
-.tabbar-in{max-width:560px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:2px}
+.tabbar-in{max-width:560px;margin:0 auto;display:grid;grid-template-columns:repeat(6,1fr);gap:0}
 .tb{display:flex;flex-direction:column;align-items:center;gap:3px;padding:5px 0 3px;border-radius:14px;
   color:var(--faint);transition:color .22s ease,transform .2s var(--ease-spring)}
 .tb:active{transform:scale(.92)}
 .tb-ic{width:38px;height:28px;border-radius:11px;display:grid;place-items:center;
   transition:background-color .28s var(--ease-ios),color .2s}
 .tb-ic svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
-.tb-lb{font-size:10.5px;font-weight:700;letter-spacing:-.01em}
+.tb-lb{font-size:10px;font-weight:700;letter-spacing:-.02em}
 .tb.on{color:var(--pri)}
 .tb.on .tb-ic{background:var(--pri-soft)}
 .tb.on .tb-ic svg{animation:pop .42s var(--ease-spring)}
@@ -463,6 +463,155 @@ html[data-theme="dark"] .toast{background:rgba(245,246,248,.96);color:#0D1117}
 .ptr.on{opacity:1}
 .ptr svg{width:17px;height:17px;transition:transform .2s}
 
+/* ── 마을 탭 ────────────────────────────────────────────── */
+.vw-wrap{display:flex;flex-direction:column;gap:10px;padding-bottom:4px}
+.vw-hud{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);
+  border-radius:16px;padding:10px 14px;box-shadow:var(--sh-1)}
+.vw-hud-l{display:flex;align-items:baseline;gap:7px;min-width:0}
+.vw-hud-l b{font-size:15px;font-weight:840;letter-spacing:-.03em;font-variant-numeric:tabular-nums;color:var(--gold)}
+html[data-theme="dark"] .vw-hud-l b{color:var(--gold)}
+.vw-hud-l span{font-size:11.5px;color:var(--sub);font-weight:650;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vw-hud-r{margin-left:auto;display:flex;align-items:center;gap:8px;flex:none}
+.vw-hud-bar{width:62px;height:6px;border-radius:99px;background:var(--card-3);overflow:hidden}
+.vw-hud-bar i{display:block;height:100%;width:0;border-radius:99px;
+  background:linear-gradient(90deg,#3E8BEA,#34B97C);transition:width .55s var(--ease-ios)}
+.vw-hud-r b{font-size:12px;font-weight:800;font-variant-numeric:tabular-nums;color:var(--ink-2)}
+
+.vw-stage{position:relative;width:fit-content;max-width:100%;margin:0 auto;padding:6px;border-radius:20px;
+  background:linear-gradient(180deg,#16273F,#0C1624);border:1px solid rgba(255,255,255,.07);
+  box-shadow:var(--sh-2)}
+html[data-theme="dark"] .vw-stage{background:linear-gradient(180deg,#0F1A2A,#080D15);border-color:rgba(255,255,255,.05)}
+.vw-map{display:block;height:clamp(240px,calc(100dvh - 474px),384px);width:auto;max-width:100%;border-radius:15px;
+  image-rendering:pixelated;image-rendering:crisp-edges;touch-action:manipulation;cursor:pointer;background:#5E9E47}
+.vw-labels{position:absolute;inset:6px;pointer-events:none;overflow:hidden;border-radius:15px}
+.vw-tag{position:absolute;transform:translate(-50%,-100%);pointer-events:auto;white-space:nowrap;
+  font-size:8.5px;font-weight:750;letter-spacing:-.02em;color:#F7F3E8;line-height:1;
+  background:rgba(12,22,36,.82);border:1px solid rgba(255,255,255,.18);border-radius:99px;
+  padding:2.5px 5.5px;box-shadow:0 1px 3px rgba(0,0,0,.35);transition:transform .16s var(--ease-spring),background-color .2s}
+.vw-tag.below{transform:translate(-50%,0)}
+.vw-tag:active{transform:translate(-50%,-100%) scale(.92);background:rgba(47,107,255,.9)}
+
+.vw-dlg{position:absolute;left:10px;right:10px;bottom:10px;z-index:3;display:none;flex-direction:column;gap:7px;
+  max-height:72%;padding:10px 11px 9px;border-radius:12px;
+  background:#FFFCF2;border:2px solid #23282F;box-shadow:0 12px 26px rgba(6,12,20,.45),inset 0 0 0 2px #FFF;
+  animation:dlgIn .24s var(--ease-spring) both}
+.vw-dlg.on{display:flex}
+@keyframes dlgIn{from{opacity:0;transform:translateY(10px) scale(.97)}to{opacity:1;transform:none}}
+html[data-theme="dark"] .vw-dlg{background:#14181E;border-color:#000;box-shadow:0 12px 26px rgba(0,0,0,.6),inset 0 0 0 2px #232A33}
+.vw-dlg-h{display:flex;align-items:center;gap:7px;flex:none}
+.vw-dlg-ico{width:24px;height:24px;flex:none;display:grid;place-items:center;border-radius:8px;font-size:14px;
+  background:#F2E6C9;border:1px solid #D9C79C}
+html[data-theme="dark"] .vw-dlg-ico{background:#2A2418;border-color:#4A3F28}
+.vw-dlg-h h3{font-size:13.5px;font-weight:840;letter-spacing:-.03em;color:#1A1E24;white-space:nowrap}
+html[data-theme="dark"] .vw-dlg-h h3{color:#F2F3F5}
+.vw-dlg-n{font-size:10px;font-weight:750;color:#7A7159;background:#F1E7D2;border-radius:99px;padding:2px 7px;white-space:nowrap}
+html[data-theme="dark"] .vw-dlg-n{color:#C9B98C;background:#2A2418}
+.vw-dlg-x{margin-left:auto;width:24px;height:24px;flex:none;border-radius:8px;display:grid;place-items:center;
+  font-size:11px;font-weight:800;color:#6B6350;background:#F1E7D2}
+html[data-theme="dark"] .vw-dlg-x{color:#B9B2A2;background:#2A2F38}
+.vw-dlg-say{flex:none;font-size:12px;line-height:1.5;color:#3A3527;font-weight:600;letter-spacing:-.01em;min-height:2.9em}
+html[data-theme="dark"] .vw-dlg-say{color:#CFD3DA}
+.vw-dlg-list{flex:1 1 auto;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;margin:0 -3px;padding:0 3px}
+.vw-rows{display:flex;flex-direction:column;gap:4px}
+.vw-rows.dim{opacity:.62}
+.vw-rows-h{font-size:9.5px;font-weight:800;color:#8A8067;letter-spacing:.02em;margin:7px 2px 4px}
+html[data-theme="dark"] .vw-rows-h{color:#8C93A0}
+.vw-row{display:flex;align-items:center;gap:7px;width:100%;text-align:left;padding:6px 8px;border-radius:9px;
+  background:#F6F0E1;border:1px solid #EADFC6;transition:transform .14s var(--ease-spring),background-color .18s}
+.vw-row:active{transform:scale(.985);background:#EFE6D2}
+html[data-theme="dark"] .vw-row{background:#1C222A;border-color:#2A313B}
+html[data-theme="dark"] .vw-row:active{background:#232B35}
+.vw-row.flat{background:#FBF7EC}
+html[data-theme="dark"] .vw-row.flat{background:#191E25}
+.vw-row-ic{width:19px;height:19px;flex:none;display:grid;place-items:center;border-radius:6px;font-size:11px;background:#EFE4CB}
+html[data-theme="dark"] .vw-row-ic{background:#262D36}
+.vw-row-tx{flex:1;min-width:0;display:block}
+.vw-row-tx b{display:block;font-size:11.5px;font-weight:800;letter-spacing:-.03em;color:#1F2329;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vw-row-tx i{display:block;font-style:normal;font-size:9.5px;font-weight:600;color:#7C7360;margin-top:1px;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html[data-theme="dark"] .vw-row-tx b{color:#EEF0F3}
+html[data-theme="dark"] .vw-row-tx i{color:#98A0A9}
+.vw-row-end{flex:none;display:flex;align-items:center;gap:4px}
+.vw-row .pill{font-size:8.5px;padding:2px 5px}
+.vw-row .dnum{font-size:9.5px;padding:2px 4px}
+.vw-empty{font-size:11.5px;color:#7C7360;font-weight:600;padding:6px 2px}
+html[data-theme="dark"] .vw-empty{color:#98A0A9}
+.vw-meta{font-size:9px;color:#8A8067;font-weight:600;margin:8px 2px 0;line-height:1.5}
+html[data-theme="dark"] .vw-meta{color:#8C93A0}
+.vw-dlg-f{flex:none;display:flex;align-items:center;gap:8px;padding-top:2px}
+.vw-lnk{font-size:10px;font-weight:800;color:#2F6BFF;background:#E9EFFF;border-radius:99px;padding:4px 9px}
+html[data-theme="dark"] .vw-lnk{color:#9DBBFF;background:#1B2536}
+.vw-dlg-tip{margin-left:auto;font-size:8.5px;font-weight:650;color:#9A9074}
+html[data-theme="dark"] .vw-dlg-tip{color:#79808B}
+
+.vw-ctl{display:flex;align-items:center;justify-content:center;gap:26px;padding:2px 0 0}
+.vw-pad{display:grid;grid-template-columns:repeat(3,42px);grid-template-rows:repeat(3,42px);gap:3px;
+  grid-template-areas:". up ." "left mid right" ". down ."}
+.vw-pb{display:grid;place-items:center;border-radius:13px;background:var(--card);border:1px solid var(--line);
+  color:var(--ink-2);font-size:11px;box-shadow:var(--sh-1);
+  transition:transform .12s var(--ease-spring),background-color .16s,color .16s}
+.vw-pb.up{grid-area:up}.vw-pb.left{grid-area:left}.vw-pb.right{grid-area:right}.vw-pb.down{grid-area:down}
+.vw-pb:active{transform:scale(.9);background:var(--pri);border-color:var(--pri);color:#fff}
+.vw-pad-mid{grid-area:mid;display:grid;place-items:center;border-radius:13px;background:var(--card-3)}
+.vw-pad-mid i{width:7px;height:7px;border-radius:50%;background:var(--line-2)}
+.vw-a{width:60px;height:60px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;
+  background:radial-gradient(circle at 35% 30%,#4C86FF,#2F5FE0);color:#fff;
+  box-shadow:0 6px 16px -6px rgba(47,107,255,.95),inset 0 -2px 0 rgba(0,0,0,.18);
+  transition:transform .12s var(--ease-spring)}
+.vw-a:active{transform:scale(.93)}
+.vw-a b{font-size:17px;font-weight:850;letter-spacing:-.02em;line-height:1}
+.vw-a span{font-size:8.5px;font-weight:700;opacity:.88;letter-spacing:0}
+.vw-hint{text-align:center;font-size:10px;color:var(--faint);font-weight:600;letter-spacing:-.01em;padding:0 6px}
+
+@media (max-height:720px){
+  .vw-pad{grid-template-columns:repeat(3,38px);grid-template-rows:repeat(3,38px)}
+  .vw-a{width:52px;height:52px}
+}
+body.tab-village .clocks{display:none}
+body.tab-village .hdr-row{min-height:40px}
+
+/* ── 당첨 탭 ─────────────────────────────────────────────── */
+.rf-hero{display:flex;align-items:center;gap:14px;background:linear-gradient(158deg,#2C2130,#17121C 62%,#120F16);
+  color:#F6F4EF;border-radius:24px;padding:16px 17px;box-shadow:var(--sh-hero);position:relative;overflow:hidden}
+.rf-hero::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(120% 90% at 105% -30%,rgba(228,120,150,.28),transparent 60%)}
+.rf-hero-l{display:flex;flex-direction:column;align-items:flex-start;gap:1px;flex:none}
+.rf-hero-l span{font-size:10.5px;font-weight:700;color:rgba(246,244,239,.62);letter-spacing:0}
+.rf-hero-l b{font-size:38px;font-weight:860;letter-spacing:-.05em;line-height:.9;font-variant-numeric:tabular-nums}
+.rf-hero-l i{font-size:12px;font-style:normal;font-weight:700;color:rgba(246,244,239,.62);margin-left:2px}
+.rf-hero-r{flex:1;min-width:0;position:relative;z-index:1}
+.rf-hero-t{font-size:13px;font-weight:750;letter-spacing:-.02em}
+.rf-hero-t b{font-weight:850;font-variant-numeric:tabular-nums}
+.rf-hero-s{font-size:10.5px;color:rgba(246,244,239,.58);font-weight:600;margin-top:3px;line-height:1.45}
+.rf-chans{display:flex;gap:6px;margin-top:10px;flex-wrap:wrap}
+.rf-chan{display:inline-flex;align-items:center;gap:5px;font-size:10.5px;font-weight:700;letter-spacing:-.01em;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--r-pill);padding:5px 10px;box-shadow:var(--sh-1);color:var(--sub)}
+.rf-chan i{width:5px;height:5px;border-radius:50%;flex:none}
+.rf-chan.ok i{background:var(--green)}.rf-chan.wait i{background:var(--amber)}
+.rf-g{margin-top:14px}
+.rf-g-h{display:flex;align-items:center;gap:7px;padding:0 2px 7px}
+.rf-g-h b{font-size:12.5px;font-weight:820;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.rf-g-h span{font-size:10.5px;color:var(--faint);font-weight:650}
+.rf-g-h .dnum{margin-left:auto}
+.rf-rows{display:flex;flex-direction:column;gap:6px}
+.rf-row{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);
+  border-radius:15px;padding:10px 12px;box-shadow:var(--sh-1)}
+.rf-row .ico{width:32px;height:32px;border-radius:10px;font-size:15px}
+.rf-tx{flex:1;min-width:0}
+.rf-tx b{display:block;font-size:13px;font-weight:780;letter-spacing:-.03em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rf-tx i{display:block;font-style:normal;font-size:10.5px;color:var(--sub);font-weight:600;margin-top:2px;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rf-row .pill{flex:none}
+.rf-row.past{opacity:.55}
+.rf-empty{padding:20px 6px;text-align:center;font-size:12px;color:var(--faint);font-weight:600}
+.rf-teaser{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);
+  border-radius:var(--r-card);padding:13px 15px;box-shadow:var(--sh-1)}
+.rf-teaser .rf-hero-l b{font-size:26px;color:var(--ink);letter-spacing:-.05em}
+.rf-teaser .rf-hero-l span,.rf-teaser .rf-hero-l i{color:var(--faint)}.rf-teaser .rf-tt{flex:1;min-width:0}
+.rf-teaser .rf-tt b{display:block;font-size:13px;font-weight:780;letter-spacing:-.03em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rf-teaser .rf-tt i{display:block;font-style:normal;font-size:10.5px;color:var(--sub);font-weight:600;margin-top:2px}
+
 @media (prefers-reduced-motion:reduce){
   *{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important}
 }
@@ -504,6 +653,10 @@ html[data-theme="dark"] .toast{background:rgba(245,246,248,.96);color:#0D1117}
       <div class="rows" id="todoList"></div>
     </section>
     <section class="sect">
+      <div class="sect-h"><div class="sect-l"><h2>당첨·발표</h2><span class="cnt" id="rfTeaseCnt"></span></div><button class="link" data-goto="raffle">전체 보기</button></div>
+      <article class="rf-teaser pressable" id="rfTeaser" role="button" tabindex="0" aria-label="당첨·발표 대기 자세히 보기"></article>
+    </section>
+    <section class="sect">
       <div class="sect-h"><h2>이번 주</h2><button class="link" data-goto="plan">일정 전체</button></div>
       <div class="rows" id="weekList"></div>
     </section>
@@ -511,6 +664,20 @@ html[data-theme="dark"] .toast{background:rgba(245,246,248,.96);color:#0D1117}
       <div class="stamp" id="stamp"><i></i>불러오는 중…</div>
       <p>개인정보 없이 공개되는 요약 화면입니다.<br>체크와 메모는 이 기기에만 저장됩니다.</p>
     </div>
+  </section>
+
+  <!-- 당첨 -->
+  <section class="view" id="v-raffle" role="tabpanel" aria-label="당첨">
+    <div class="rf-hero">
+      <div class="rf-hero-l"><span>당첨</span><div><b id="rfWins">0</b><i>건</i></div></div>
+      <div class="rf-hero-r">
+        <div class="rf-hero-t">발표 대기 <b id="rfWait">0</b>건</div>
+        <div class="rf-hero-s" id="rfNote">확인 중…</div>
+      </div>
+    </div>
+    <div class="rf-chans" id="rfChans"></div>
+    <div id="rfBody"></div>
+    <div class="foot"><p>응모 이력에서 개인정보를 뺀 일정만 보여 줍니다.<br>발표·당첨 연락은 문자로 오는 경우가 많아 확인 전인 채널은 ‘확인 전’으로 표시합니다.</p></div>
   </section>
 
   <!-- 보드 -->
@@ -568,6 +735,50 @@ html[data-theme="dark"] .toast{background:rgba(245,246,248,.96);color:#0D1117}
     <div class="note-list" id="noteList"></div>
     <div class="foot"><p>메모는 서버로 보내지 않고 브라우저 저장소에만 남습니다.</p></div>
   </section>
+  <!-- 마을 -->
+  <section class="view" id="v-village" role="tabpanel" aria-label="마을">
+    <div class="vw-wrap">
+      <div class="vw-hud">
+        <div class="vw-hud-l"><b id="vwLevel">LV.0</b><span id="vwCount">불러오는 중…</span></div>
+        <div class="vw-hud-r">
+          <div class="vw-hud-bar"><i id="vwBar"></i></div>
+          <b id="vwPct">0%</b>
+        </div>
+      </div>
+
+      <div class="vw-stage">
+        <canvas class="vw-map" id="vwMap" width="720" height="864" aria-label="현황판 마을 지도. 건물을 누르거나 걸어가면 대화창이 열립니다."></canvas>
+        <div class="vw-labels" id="vwLabels"></div>
+
+        <div class="vw-dlg" id="vwDlg" role="dialog" aria-label="마을 대화창">
+          <div class="vw-dlg-h">
+            <span class="vw-dlg-ico" id="vwDlgIco">🏨</span>
+            <h3 id="vwDlgName">마을</h3>
+            <span class="vw-dlg-n" id="vwDlgN"></span>
+            <button class="vw-dlg-x" id="vwDlgX" aria-label="대화창 닫기">✕</button>
+          </div>
+          <p class="vw-dlg-say" id="vwDlgSay"></p>
+          <div class="vw-dlg-list" id="vwDlgList"></div>
+          <div class="vw-dlg-f">
+            <button class="vw-lnk" id="vwDlgGo" hidden>보드에서 보기</button>
+            <span class="vw-dlg-tip">항목을 누르면 자세히 열려요</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="vw-ctl">
+        <div class="vw-pad" role="group" aria-label="이동">
+          <button class="vw-pb up" data-vwdir="up" aria-label="위로">▲</button>
+          <button class="vw-pb left" data-vwdir="left" aria-label="왼쪽">◀</button>
+          <span class="vw-pad-mid" aria-hidden="true"><i></i></span>
+          <button class="vw-pb right" data-vwdir="right" aria-label="오른쪽">▶</button>
+          <button class="vw-pb down" data-vwdir="down" aria-label="아래로">▼</button>
+        </div>
+        <button class="vw-a" id="vwA" aria-label="대화"><b>A</b><span>대화</span></button>
+      </div>
+      <p class="vw-hint">건물 이름표를 눌러도 바로 열려요 · 지도의 아무 곳이나 눌러 걸어가요</p>
+    </div>
+  </section>
 </main>
 
 <nav class="tabbar" aria-label="화면 이동">
@@ -575,6 +786,14 @@ html[data-theme="dark"] .toast{background:rgba(245,246,248,.96);color:#0D1117}
     <button class="tb on" data-tab="home" role="tab" aria-selected="true">
       <span class="tb-ic"><svg viewBox="0 0 24 24"><path d="M4 10.6 12 4l8 6.6"/><path d="M6.4 9.6V20h11.2V9.6"/><path d="M10.4 20v-5.4h3.2V20"/></svg></span>
       <span class="tb-lb">홈</span>
+    </button>
+    <button class="tb" data-tab="village" role="tab" aria-selected="false">
+      <span class="tb-ic"><svg viewBox="0 0 24 24"><path d="M3.6 20v-7.2L8 9.4l4.4 3.4V20"/><path d="M15.4 20v-4.6h5.2V20"/><path d="M2.6 20h18.8"/><path d="M7 20v-3.2h2V20"/></svg></span>
+      <span class="tb-lb">마을</span>
+    </button>
+    <button class="tb" data-tab="raffle" role="tab" aria-selected="false">
+      <span class="tb-ic"><svg viewBox="0 0 24 24"><path d="M4.2 10.8h15.6v8.4a1.6 1.6 0 0 1-1.6 1.6H5.8a1.6 1.6 0 0 1-1.6-1.6z"/><path d="M3.2 7.2h17.6V11H3.2z"/><path d="M12 7.2v13.6"/><path d="M12 7.2C12 4.9 10.6 3.2 8.8 3.2S6.1 4.4 6.4 5.6c.3 1.2 2 1.6 5.6 1.6z"/><path d="M12 7.2c0-2.3 1.4-4 3.2-4s2.7 1.2 2.4 2.4c-.3 1.2-2 1.6-5.6 1.6z"/></svg></span>
+      <span class="tb-lb">당첨</span>
     </button>
     <button class="tb" data-tab="board" role="tab" aria-selected="false">
       <span class="tb-ic"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg></span>
@@ -601,9 +820,10 @@ html[data-theme="dark"] .toast{background:rgba(245,246,248,.96);color:#0D1117}
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="m5.5 11.5 6.5-6.5 6.5 6.5"/></svg>
 </div>
 
+<script src="./village.js"></script>
 <script>
 "use strict";
-const BUILD = "hw-board-v15";
+const BUILD = "hw-board-v16";
 const K = {theme:"hw15.theme", tab:"hw15.tab", checks:"hw15.checks", notes:"hw15.notes", view:"hw15.view", group:"hw15.group", nf:"hw15.nf"};
 
 /* 데이터를 못 받았을 때 쓰는 최소 골격(개인정보 없음) */
@@ -621,7 +841,8 @@ const FALLBACK = {
     {key:"active",label:"진행 중",hint:"이미 굴러가고 있는 것",tone:"blue"},
     {key:"soon",label:"예정",hint:"날짜가 정해진 것",tone:"violet"},
     {key:"done",label:"완료",hint:"최근에 끝낸 것",tone:"green"}],
-  items:[], schedule:[]
+  items:[], schedule:[],
+  raffle:{wins:0,winsNote:"확인 중",channels:[],draws:[],enterCount:0}
 };
 
 const $ = (s,r=document)=>r.querySelector(s);
@@ -639,7 +860,7 @@ const S = {
   checks: load(K.checks,{}), notes: load(K.notes,[]),
   sheetId: null
 };
-if(!["home","board","plan","notes"].includes(S.tab)) S.tab = "home";
+if(!["home","village","raffle","board","plan","notes"].includes(S.tab)) S.tab = "home";
 
 /* ── 날짜 ─────────────────────────────────────────────── */
 function startOfDay(d){const x=new Date(d);x.setHours(0,0,0,0);return x}
@@ -1216,17 +1437,96 @@ function bindOpeners(root){
   });
 }
 
+/* ── 당첨·발표 ─────────────────────────────────────────── */
+function raffle(){ return (DATA&&DATA.raffle)||FALLBACK.raffle; }
+function rfRow(d){
+  const past = d.status==="past" || (d.date && daysTo(d.date)<0);
+  const meta = [d.prize, d.winners, d.note].filter(Boolean).join(" · ");
+  return `<article class="rf-row ${past?"past":""}">
+    <span class="ico b-${esc(d.tone||"rose")}">🎁</span>
+    <div class="rf-tx"><b>${esc(d.host)}</b><i>${esc(meta)}</i></div>
+    ${past?`<span class="pill p-neutral">지남</span>`:`<span class="pill p-${esc(d.tone||"rose")}">대기</span>`}
+  </article>`;
+}
+function rfGroup(list){
+  const map = [];
+  list.slice().sort((a,b)=>String(a.date).localeCompare(String(b.date))).forEach(d=>{
+    const g = map.find(x=>x.date===d.date);
+    if(g) g.list.push(d); else map.push({date:d.date, list:[d]});
+  });
+  return map.map(g=>{
+    const n = daysTo(g.date);
+    const wd = "일월화수목금토"[new Date(g.date+"T00:00:00").getDay()];
+    return `<div class="rf-g">
+      <div class="rf-g-h"><b>${esc(mdLabel(g.date))}</b><span>${esc(wd)}요일</span><span class="dnum ${dClass(n)}">${esc(dLabel(n))}</span></div>
+      <div class="rf-rows">${g.list.map(rfRow).join("")}</div>
+    </div>`;
+  }).join("");
+}
+function renderRaffle(){
+  const r = raffle();
+  const draws = (r.draws||[]);
+  const dated = draws.filter(d=>d.date && !isNaN(new Date(String(d.date)+"T00:00:00")));
+  const up = dated.filter(d=>daysTo(d.date)>=0);
+  const past = dated.filter(d=>daysTo(d.date)<0);
+  const undated = draws.filter(d=>!d.date);
+
+  const wins=$("#rfWins"); if(wins) wins.textContent = (r.wins==null?0:r.wins);
+  const wait=$("#rfWait"); if(wait) wait.textContent = up.length + undated.length;
+  const note=$("#rfNote"); if(note) note.textContent = r.winsNote||"";
+  const chans=$("#rfChans");
+  if(chans) chans.innerHTML = (r.channels||[]).map(c=>
+    `<span class="rf-chan ${c.tone==="green"?"ok":"wait"}"><i></i>${esc(c.k)} · ${esc(c.v)}</span>`).join("");
+
+  const body=$("#rfBody"); if(!body) return;
+  let html="";
+  html += `<section class="sect">
+    <div class="sect-h"><div class="sect-l"><h2>발표 일정</h2><span class="cnt">${up.length}건</span></div></div>
+    ${up.length?rfGroup(up):`<div class="rf-empty">예정된 발표가 없어요.</div>`}
+  </section>`;
+  if(undated.length){
+    html += `<section class="sect">
+      <div class="sect-h"><div class="sect-l"><h2>발표일 미정</h2><span class="cnt">${undated.length}건</span></div></div>
+      <div class="rf-rows">${undated.map(rfRow).join("")}</div>
+    </section>`;
+  }
+  if(past.length){
+    html += `<section class="sect">
+      <div class="sect-h"><h2>지난 발표</h2></div>
+      ${rfGroup(past)}
+    </section>`;
+  }
+  body.innerHTML = html;
+}
+function renderRaffleTeaser(){
+  const el=$("#rfTeaser"); if(!el) return;
+  const r = raffle();
+  const up = (r.draws||[]).filter(d=>d.date && daysTo(d.date)>=0)
+    .sort((a,b)=>String(a.date).localeCompare(String(b.date)));
+  const next = up[0];
+  const cnt=$("#rfTeaseCnt"); if(cnt) cnt.textContent = up.length?up.length+"건 대기":"";
+  el.innerHTML = `<div class="rf-hero-l"><span>당첨</span><div><b>${r.wins==null?0:r.wins}</b><i>건</i></div></div>
+    <div class="rf-tt">
+      <b>${next?esc(next.host)+" · "+esc(next.prize||""):"발표 예정 없음"}</b>
+      <i>${next?esc(dLabel(daysTo(next.date)))+" · "+esc(mdLabel(next.date))+(up.length>1?" 외 "+(up.length-1)+"건":""):esc(r.winsNote||"")}</i>
+    </div>
+    <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color:var(--faint);flex:none"><path d="m9 6 6 6-6 6"/></svg>`;
+}
+
 /* ── 탭 ───────────────────────────────────────────────── */
 function setTab(t,opts){
-  if(!["home","board","plan","notes"].includes(t)) t="home";
+  if(!["home","village","raffle","board","plan","notes"].includes(t)) t="home";
   S.tab=t; localStorage.setItem(K.tab,t);
   $$(".view").forEach(v=>v.classList.toggle("on",v.id==="v-"+t));
   $$(".tb").forEach(b=>{
     const on=b.dataset.tab===t;
     b.classList.toggle("on",on); b.setAttribute("aria-selected",on?"true":"false");
   });
+  if(window.Village){ if(t==="village") window.Village.show(); else window.Village.hide(); }
+  document.body.classList.toggle("tab-village", t==="village");
   if(!opts||!opts.keepScroll) window.scrollTo(0,0);
   if(t==="board"){ renderSeg(); renderBoard(); }
+  if(t==="raffle") renderRaffle();
   if(t==="plan") renderTimeline();
   if(t==="notes") renderNotes();
   $("#hdr").classList.toggle("edge", window.scrollY>4);
@@ -1234,6 +1534,11 @@ function setTab(t,opts){
 function initTabs(){
   $$(".tb").forEach(b=>b.addEventListener("click",()=>{buzz(6); setTab(b.dataset.tab);}));
   $$("[data-goto]").forEach(b=>b.addEventListener("click",()=>setTab(b.dataset.goto)));
+  const teaser=$("#rfTeaser");
+  if(teaser){
+    teaser.addEventListener("click",()=>setTab("raffle"));
+    teaser.addEventListener("keydown",e=>{ if(e.key==="Enter"||e.key===" "){ e.preventDefault(); setTab("raffle"); } });
+  }
 }
 
 /* ── 검색/보기 ─────────────────────────────────────────── */
@@ -1313,6 +1618,8 @@ function renderAll(){
   $("#appSub").textContent = dateTxt;
   renderHero(); renderRail(); renderBento(); renderHome();
   renderSeg(); renderBoard(); renderTimeline(); renderNotes();
+  renderRaffle(); renderRaffleTeaser();
+  if(window.Village) window.Village.refresh();
   syncHeaderHeight();
 }
 

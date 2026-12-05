@@ -1,8 +1,9 @@
-/* 현황판 — 오프라인 셸 (v15) */
-const CACHE = "hw-board-v15";
+/* 현황판 — 오프라인 셸 (v16) */
+const CACHE = "hw-board-v16";
 const SHELL = [
   "./",
   "./index.html",
+  "./village.js",
   "./manifest.json",
   "./icons/icon-180.png",
   "./icons/icon-192.png",

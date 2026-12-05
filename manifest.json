@@ -20,6 +20,8 @@
   ],
   "shortcuts": [
     { "name": "진행 보드", "url": "./#board" },
+    { "name": "마을", "url": "./#village" },
+    { "name": "당첨", "url": "./#raffle" },
     { "name": "일정", "url": "./#plan" },
     { "name": "메모", "url": "./#notes" }
   ]

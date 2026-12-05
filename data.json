@@ -2,8 +2,8 @@
   "meta": {
     "title": "현황판",
     "subtitle": "출장 · 구직 · 생활 한 화면",
-    "updated": "2026-12-04T17:12:00-05:00",
-    "updatedLabel": "12.04 17:12 EST",
+    "updated": "2026-12-05T10:10:00-05:00",
+    "updatedLabel": "12.05 10:10 EST",
     "note": "개인정보 없이 공개되는 요약 화면입니다."
   },
   "trip": {
@@ -70,7 +70,7 @@
     }
   ],
   "stats": [
-    { "k": "무료응모", "v": "53", "u": "건", "tone": "rose", "note": "누적" },
+    { "k": "무료응모", "v": "57", "u": "건", "tone": "rose", "note": "누적" },
     { "k": "블로그", "v": "17", "u": "편", "tone": "violet", "note": "비공개" },
     { "k": "계정 연결", "v": "38", "u": "곳", "tone": "teal", "note": "유지" },
     { "k": "공모주", "v": "10", "u": "건", "tone": "blue", "note": "12월" }
@@ -238,15 +238,15 @@
       "id": "giveaway-53",
       "group": "active",
       "icon": "🎁",
-      "title": "무료응모 53건",
-      "sub": "12.04~12.08 마감분 추가 완료",
-      "status": "누적 53",
+      "title": "무료응모 57건",
+      "sub": "12.05 추가 4건 반영",
+      "status": "누적 57",
       "tone": "rose",
       "priority": "low",
-      "note": "0원으로 참여할 수 있는 응모만 골라 누적 53건을 마쳤습니다. 본인인증이나 카카오·소통24 계정이 필요한 건은 보류 목록에 따로 남겨 두었습니다.",
+      "note": "0원으로 참여할 수 있는 응모만 골라 누적 57건을 마쳤습니다. 12/5에 서울의 밤·교보교육재단·서초 10대 뉴스·뮤클리 4건을 더했습니다. 본인인증이나 계정이 필요한 건은 보류 목록에 따로 남겨 두었습니다.",
       "facts": [
-        ["누적", "53건"],
-        ["최근", "12.04~12.08 마감분"],
+        ["누적", "57건"],
+        ["최근", "12.05 4건"],
         ["보류", "인증 필요 건"]
       ]
     },
@@ -448,8 +448,7 @@
       ]
     }
   ],
-  "schedule": [
-    {
+  "schedule": [    {
       "date": "2026-12-04",
       "time": "10:05",
       "icon": "💳",
@@ -545,5 +544,268 @@
       "note": "유료 16박",
       "tone": "violet"
     }
-  ]
+  ],
+  "raffle": {
+    "checkedLabel": "12.05 09:00 EST",
+    "wins": 0,
+    "winsNote": "메일함 기준 당첨 안내 0건 · 문자·NOL 앱은 아직 확인 전",
+    "channels": [
+      {
+        "k": "메일",
+        "v": "확인 완료",
+        "tone": "green"
+      },
+      {
+        "k": "문자",
+        "v": "확인 전",
+        "tone": "amber"
+      },
+      {
+        "k": "NOL 앱",
+        "v": "확인 전",
+        "tone": "amber"
+      }
+    ],
+    "enterCount": 57,
+    "draws": [
+      {
+        "date": "2026-12-02",
+        "host": "국가유산진흥원",
+        "prize": "아메리카노",
+        "winners": "50명",
+        "tone": "neutral",
+        "status": "past",
+        "note": "연락·메일 없음"
+      },
+      {
+        "date": "2026-12-07",
+        "host": "한국은행",
+        "prize": "투썸 1만원권",
+        "winners": "50명",
+        "tone": "rose"
+      },
+      {
+        "date": "2026-12-08",
+        "host": "국민연금공단",
+        "prize": "편의점 1만원권",
+        "winners": "400명",
+        "tone": "rose",
+        "note": "기초연금 초성퀴즈"
+      },
+      {
+        "date": "2026-12-08",
+        "host": "한국보건복지인재원",
+        "prize": "메가MGC커피",
+        "winners": "30명",
+        "tone": "rose"
+      },
+      {
+        "date": "2026-12-09",
+        "host": "디지털에볼루션",
+        "prize": "네이버페이 5천원",
+        "winners": "40명",
+        "tone": "rose",
+        "note": "국가데이터처"
+      },
+      {
+        "date": "2026-12-09",
+        "host": "NH농협은행",
+        "prize": "던킨 도너츠 10개입",
+        "winners": "10명",
+        "tone": "rose",
+        "note": "올랭말랭 EP.10"
+      },
+      {
+        "date": "2026-12-09",
+        "host": "LG그룹",
+        "prize": "네이버페이 1만원권",
+        "winners": "50명",
+        "tone": "rose",
+        "note": "스마일 클래스"
+      },
+      {
+        "date": "2026-12-09",
+        "host": "한국산업은행",
+        "prize": "네이버페이 5천원",
+        "winners": "20명",
+        "tone": "rose",
+        "note": "KDB이슈터치 EP.15"
+      },
+      {
+        "date": "2026-12-10",
+        "host": "서울시",
+        "prize": "투썸 아메리카노 R",
+        "winners": "500명",
+        "tone": "rose",
+        "note": "서울의 밤 · 11:00"
+      },
+      {
+        "date": "2026-12-11",
+        "host": "질병관리청",
+        "prize": "네이버페이 5천원",
+        "winners": "60명",
+        "tone": "rose",
+        "note": "아프지마TV"
+      },
+      {
+        "date": "2026-12-14",
+        "host": "국립현대미술관",
+        "prize": "아티제 1만원권",
+        "winners": "63명",
+        "tone": "violet",
+        "note": "뮤클리 설문 · 개별 연락"
+      },
+      {
+        "date": "2026-12-14",
+        "host": "NH농협생명",
+        "prize": "투썸 아메리카노",
+        "winners": "300명",
+        "tone": "violet",
+        "note": "12월 2주차"
+      },
+      {
+        "date": "2026-12-15",
+        "host": "교보교육재단",
+        "prize": "커피 1만원권",
+        "winners": "300명",
+        "tone": "violet",
+        "note": "소년보호기관 응원"
+      },
+      {
+        "date": "2026-12-17",
+        "host": "대한민국정부",
+        "prize": "상품권",
+        "winners": null,
+        "tone": "blue",
+        "note": "문화·뷰티헬스·커피"
+      },
+      {
+        "date": "2026-12-18",
+        "host": "서초구",
+        "prize": "커피 기프티콘",
+        "winners": "300명",
+        "tone": "blue",
+        "note": "10대 뉴스 · 페이지 12/18"
+      },
+      {
+        "date": "2026-12-18",
+        "host": "성남시",
+        "prize": "올리브영 3만원권",
+        "winners": "3명",
+        "tone": "blue",
+        "note": "성남TV"
+      },
+      {
+        "date": "2026-12-21",
+        "host": "대한민국정부",
+        "prize": "치킨 상품권",
+        "winners": "50명",
+        "tone": "blue"
+      },
+      {
+        "date": "2026-12-22",
+        "host": "투어전북",
+        "prize": "네이버페이 5천원",
+        "winners": "50명",
+        "tone": "blue",
+        "note": "뉴스레터"
+      },
+      {
+        "date": "2026-12-28",
+        "host": "대한민국정부",
+        "prize": "상품권",
+        "winners": null,
+        "tone": "blue",
+        "note": "장보기·문화·커피"
+      },
+      {
+        "date": null,
+        "host": "한국바이오안전성정보센터",
+        "prize": "아메리카노",
+        "winners": "30명",
+        "tone": "neutral",
+        "note": "12월 중"
+      },
+      {
+        "date": null,
+        "host": "코오롱",
+        "prize": "네이버페이 1만원권",
+        "winners": "30명",
+        "tone": "neutral",
+        "note": "12.02 제출"
+      },
+      {
+        "date": null,
+        "host": "전력거래소",
+        "prize": "아이스아메리카노",
+        "winners": "30명",
+        "tone": "neutral",
+        "note": "12.02 제출"
+      },
+      {
+        "date": null,
+        "host": "지식인사이드",
+        "prize": "베개 10명 · 투썸 5천원 30명",
+        "winners": "40명",
+        "tone": "neutral",
+        "note": "12.02 제출"
+      },
+      {
+        "date": null,
+        "host": "스마일게이트",
+        "prize": "네이버페이 · 커피빈",
+        "winners": "20명",
+        "tone": "neutral",
+        "note": "12.02 제출"
+      },
+      {
+        "date": null,
+        "host": "장성군",
+        "prize": "상품권 1만원",
+        "winners": "50명",
+        "tone": "neutral",
+        "note": "12.02 제출"
+      },
+      {
+        "date": null,
+        "host": "산업통상부",
+        "prize": "트레블키트 · 올리브영 1만원",
+        "winners": "40명",
+        "tone": "neutral",
+        "note": "12.04 제출"
+      },
+      {
+        "date": null,
+        "host": "재정경제부",
+        "prize": "커피",
+        "winners": "10명",
+        "tone": "neutral",
+        "note": "12.04 제출"
+      },
+      {
+        "date": null,
+        "host": "통일부",
+        "prize": "커피",
+        "winners": "30명",
+        "tone": "neutral",
+        "note": "12.04 제출"
+      },
+      {
+        "date": null,
+        "host": "인천교육청",
+        "prize": "올리브영 5천원",
+        "winners": "20명",
+        "tone": "neutral",
+        "note": "12.04 제출"
+      },
+      {
+        "date": null,
+        "host": "오산시",
+        "prize": "투썸 아메리카노",
+        "winners": "30명",
+        "tone": "neutral",
+        "note": "12.04 제출"
+      }
+    ]
+  }
 }
